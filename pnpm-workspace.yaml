@@ -1,2 +1,5 @@
 packages:
   - apps/frontend
+
+overrides:
+  cross-spawn: ">=7.1.1"
