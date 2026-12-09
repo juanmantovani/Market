@@ -37,7 +37,7 @@ func writeRepo(t *testing.T, env string) string {
 }
 
 func TestLoadProjectDotEnvReadsTheRepositoryFile(t *testing.T) {
-	unsetEnv(t, "PORT", "STORAGE_DRIVER", "CORS_ALLOWED_ORIGIN", "SEED_DEMO_DATA", "STOCK_ALLOW_NEGATIVE", "GS1_USERNAME", "GS1_PASSWORD", "MARKET_DOTENV_PROBE")
+	unsetEnv(t, "PORT", "STORAGE_DRIVER", "DATABASE_URL", "CORS_ALLOWED_ORIGIN", "SEED_DEMO_DATA", "STOCK_ALLOW_NEGATIVE", "GS1_USERNAME", "GS1_PASSWORD", "MARKET_DOTENV_PROBE")
 	writeRepo(t, strings.Join([]string{
 		"# comment",
 		"",
